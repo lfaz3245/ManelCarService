@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Responsividade -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Agende agora - Manel Car Service</title>
+  <meta name="description" content="Agende serviços automotivos com a Manel Car Service. Atendimento rápido, peças originais e garantia de qualidade.">
+
+  <!-- Cor da interface mobile -->
+  <meta name="theme-color" content="#000000">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header role="banner">
+    <div class="logo">Manel Car Service</div>
+
+    <nav role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="localizador.html">Localizador</a></li>
+        <li><a href="agende.html" class="active" aria-current="page">Agende agora</a></li>
+        <li><a href="servicos.html">Nossos serviços</a></li>
+        <li><a href="sobre.html">Sobre nós</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="credenciamento.html">Seja um credenciado</a></li>
+        <li><a href="carreiras.html">Trabalhe conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero agende-hero" aria-labelledby="titulo-agende">
+    <h1 id="titulo-agende">Agende seu horário</h1>
+    <p>Serviços rápidos, confiáveis e com qualidade Manel.</p>
+  </section>
+
+  <!-- Formulário de agendamento -->
+  <section class="agende" aria-labelledby="titulo-agende-form">
+
+    <form class="agende-form" method="post" action="#" novalidate>
+
+      <input type="text" name="nome" placeholder="Nome completo" required autocomplete="name">
+      <input type="email" name="email" placeholder="Email" required autocomplete="email" inputmode="email">
+      <input type="tel" name="telefone" placeholder="Telefone" required autocomplete="tel" inputmode="tel">
+      <input type="text" name="localizacao" placeholder="Cidade/CEP" required autocomplete="postal-code">
+
+      <select name="servico" required>
+        <option value="" disabled selected>Selecione o serviço</option>
+        <option value="revisao">Revisão</option>
+        <option value="freios">Freios</option>
+        <option value="motor">Motor</option>
+        <option value="ar-condicionado">Ar condicionado</option>
+      </select>
+
+      <button class="btn" type="submit">Agendar</button>
+
+    </form>
+
+    <p class="agende-info">
+      ✔ Atendimento especializado • ✔ Peças originais Manel • ✔ Garantia de qualidade
+    </p>
+
+  </section>
+
+  <!-- NOVA SEÇÃO — CONTATO CORPORATIVO -->
+  <section class="contato-info">
+
+    <h2>Fale com o Manel Car Service</h2>
+    <p>Conheça os canais corporativos da rede Manel Car Service.</p>
+    <p>Direcione sua dúvida para o canal correto para receber o melhor atendimento.</p>
+
+    <h3>Faça parte da rede Manel Car Service</h3>
+    <p>Seja uma oficina credenciada. Envie-nos uma mensagem e entraremos em contato.</p>
+    <a href="credenciamento.html" class="btn">Saiba mais</a>
+
+    <p><strong>Atendimento para empresários:</strong><br>
+    Segunda a sexta-feira, das 08:00 às 17:00.</p>
+
+    <h3>Estamos prontos para te atender</h3>
+    <p>Tem dúvidas, solicitações ou sugestões? Será um prazer atendê-lo.</p>
+
+    <p><strong>Atendimento para clientes e parceiros:</strong><br>
+    Segunda a sexta-feira, das 08:00 às 18:00.</p>
+
+    <h3>Fale diretamente com uma oficina credenciada</h3>
+    <p>Busque pela sua localização para encontrar a unidade mais próxima.</p>
+    <a href="localizador.html" class="btn btn-secondary">Buscar oficina</a>
+
+  </section>
+
+  <!-- Links institucionais adicionais -->
+  <section class="services">
+
+    <div class="grid">
+
+      <div class="service">
+        <h2>Nossos serviços</h2>
+        <p>Inspeção e checagem, elétrica e eletrônica, ar condicionado, motor, freios, iluminação e pneus.</p>
+      </div>
+
+      <div class="service">
+        <h2>Sobre nós</h2>
+        <p>Quem somos, nosso conceito, gestão da qualidade e credenciamento.</p>
+      </div>
+
+      <div class="service">
+        <h2>Contato e suporte</h2>
+        <p>Portal do credenciado, Manel Brasil, reposição automotiva e site global.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <p class="copy">© 2026 Manel Car Service - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>

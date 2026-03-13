@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- Responsividade -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Trabalhe conosco - Manel Car Service</title>
+  <meta name="description" content="Envie seu currículo e faça parte da rede Manel Car Service. Oportunidades para técnicos automotivos, administrativo e comercial.">
+
+  <!-- Cor da interface mobile -->
+  <meta name="theme-color" content="#000000">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header role="banner">
+    <div class="logo">Manel Car Service</div>
+
+    <nav role="navigation" aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="localizador.html">Localizador</a></li>
+        <li><a href="agende.html">Agende agora</a></li>
+        <li><a href="servicos.html">Nossos serviços</a></li>
+        <li><a href="sobre.html">Sobre nós</a></li>
+        <li><a href="contato.html">Contato</a></li>
+        <li><a href="credenciamento.html">Seja um credenciado</a></li>
+        <li><a href="carreiras.html" class="active" aria-current="page">Trabalhe conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero carreiras-hero" aria-labelledby="titulo-carreiras">
+    <h1 id="titulo-carreiras">Trabalhe conosco</h1>
+    <p>Seu talento tem vaga na nossa rede. Faça parte da Manel Car Service.</p>
+  </section>
+
+  <!-- Áreas de atuação -->
+  <section class="areas" aria-labelledby="areas-titulo">
+    <h2 id="areas-titulo">Áreas de atuação</h2>
+
+    <div class="areas-grid">
+
+      <div class="area-card">
+        <h3>🔧 Técnicos automotivos</h3>
+        <p>Especialistas em diagnóstico e reparo de veículos.</p>
+      </div>
+
+      <div class="area-card">
+        <h3>📋 Administrativo</h3>
+        <p>Gestão, atendimento e suporte às oficinas credenciadas.</p>
+      </div>
+
+      <div class="area-card">
+        <h3>💼 Comercial</h3>
+        <p>Expansão da rede e relacionamento com clientes.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Formulário de envio de currículo -->
+  <section class="carreiras-form" aria-labelledby="form-carreiras-titulo">
+    <h2 id="form-carreiras-titulo">Envie seu currículo</h2>
+
+    <form method="post" action="#" novalidate>
+
+      <input
+        type="text"
+        placeholder="Nome completo"
+        required
+        autocomplete="name"
+      >
+
+      <input
+        type="email"
+        placeholder="Email"
+        required
+        autocomplete="email"
+        inputmode="email"
+      >
+
+      <input
+        type="tel"
+        placeholder="Telefone"
+        required
+        autocomplete="tel"
+        inputmode="tel"
+      >
+
+      <input
+        type="text"
+        placeholder="Cidade/Estado"
+        required
+        autocomplete="address-level2"
+      >
+
+      <textarea
+        placeholder="Resumo da experiência"
+        required
+      ></textarea>
+
+      <button class="btn" type="submit">Enviar currículo</button>
+
+    </form>
+  </section>
+
+  <!-- CTA extra -->
+  <section class="cta-extra" aria-labelledby="cta-carreiras-titulo">
+    <h2 id="cta-carreiras-titulo">Quer saber mais sobre nossas vagas?</h2>
+    <a href="contato.html" class="btn">Entre em contato</a>
+  </section>
+
+  <!-- Footer -->
+  <footer role="contentinfo">
+    <p class="copy">© 2026 Manel Car Service - Todos os direitos reservados</p>
+  </footer>
+
+</body>
+</html>
